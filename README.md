@@ -50,3 +50,9 @@ Ejemplo de cuerpo:
 
 ## Autor
 Davier Andrés Quinto Bejarano · SENA ADSO
+
+## Evidencias
+
+- Script de pruebas: [docs/evidencias/probar-api.sh](docs/evidencias/probar-api.sh)
+- Resultados (9 pruebas): [docs/evidencias/resultados-pruebas.txt](docs/evidencias/resultados-pruebas.txt)
+- Colección Postman: [postman/crediya-usuarios.postman_collection.json](postman/crediya-usuarios.postman_collection.json)
