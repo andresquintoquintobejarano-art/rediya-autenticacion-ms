@@ -1,0 +1,20 @@
+Pruebas API usuarios - Fri Dec  4 18:41:14 -05 2026
+----------------------------------------
+[OK  ] 1. Crear usuario -> esperado 201, recibido 201
+        {"id":1,"nombre":"Ana","correo":"ana@mail.com"}
+[OK  ] 2. Correo repetido -> esperado 409, recibido 409
+        {"error":"El correo ya está registrado"}
+[OK  ] 3. Datos invalidos -> esperado 400, recibido 400
+        {"timestamp":"2026-12-04T23:41:18.848Z","status":400,"error":"Bad Request","path":"/api/usuarios"}
+[OK  ] 4. Listar usuarios -> esperado 200, recibido 200
+        [{"id":1,"nombre":"Ana","correo":"ana@mail.com"}]
+[OK  ] 5. Consultar usuario 1 -> esperado 200, recibido 200
+        {"id":1,"nombre":"Ana","correo":"ana@mail.com"}
+[OK  ] 6. Editar usuario 1 -> esperado 200, recibido 200
+        {"id":1,"nombre":"Ana Maria","correo":"ana@mail.com"}
+[OK  ] 7. Usuario inexistente -> esperado 404, recibido 404
+        {"error":"Usuario no encontrado"}
+[OK  ] 8. Eliminar usuario 1 -> esperado 204, recibido 204
+        
+[OK  ] 9. Consultar eliminado -> esperado 404, recibido 404
+        {"error":"Usuario no encontrado"}
